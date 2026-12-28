@@ -215,10 +215,10 @@
         Revit {
             label = "Revit";
             bindings = <
-&none  &kp PLUS      &kp N7        &kp N8        &kp N9        &kp MINUS        &kp RC(Y)             &kp RC(V)             &kp RC(C)             &kp RC(X)             &kp RC(Z)             &none
-&none  &kp ASTERISK  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp SLASH        &kp LS(LC(NUMBER_6))  &kp LS(LC(NUMBER_7))  &kp LS(LC(NUMBER_8))  &kp LS(LC(NUMBER_9))  &kp LS(LC(NUMBER_0))  &none
-&none  &kp CARET     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSPACE    &kp LS(LC(NUMBER_1))  &kp LS(LC(NUMBER_2))  &kp LS(LC(NUMBER_3))  &kp LS(LC(NUMBER_4))  &kp LC(LS(NUMBER_5))  &none
-                                   &kp DOT       &kp N0        &kp ENTER        &HMR RCTRL TAB        &kp ESCAPE            &kp DELETE
+&none  &kp LC(LA(F4))  &kp N7        &kp N8        &kp N9        &kp LC(LA(F6))    &kp RC(Y)             &kp RC(V)             &kp RC(C)             &kp RC(X)             &kp RC(Z)             &none
+&none  &kp LC(LA(F3))  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp LA(LC(F5))    &kp LC(LA(NUMBER_6))  &kp LC(LA(NUMBER_7))  &kp LC(LA(NUMBER_8))  &kp LC(LA(NUMBER_9))  &kp LC(LA(NUMBER_0))  &none
+&none  &kp LA(LC(F2))  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSPACE     &kp LC(LA(NUMBER_1))  &kp LC(LA(NUMBER_2))  &kp LC(LA(NUMBER_3))  &kp LC(LA(NUMBER_4))  &kp LC(LA(NUMBER_5))  &none
+                                     &kp DOT       &kp N0        &kp ENTER         &HMR RCTRL TAB        &kp ESCAPE            &kp DELETE
             >;
         };
 
