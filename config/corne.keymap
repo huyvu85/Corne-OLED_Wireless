@@ -64,7 +64,7 @@
         };
 
         bluetooth {
-            bindings = <&mo 7>;
+            bindings = <&mo 9>;
             key-positions = <39 40 41>;
         };
 
@@ -106,11 +106,11 @@
         RevitTo0 {
             bindings = <&to 0>;
             key-positions = <39 40 41>;
-            layers = <9>;
+            layers = <7>;
         };
 
         ToRevit {
-            bindings = <&to 9>;
+            bindings = <&to 7>;
             key-positions = <39 40 41>;
             layers = <0>;
         };
@@ -206,15 +206,14 @@
             label = "Medien";
         };
 
-        bluetooth {
+        Revit {
+            label = "Revit";
             bindings = <
-&none  &none         &none         &none           &none         &none           &none  &none  &none  &none  &none  &none
-&none  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2    &bt BT_SEL 3  &bt BT_SEL 4    &none  &none  &none  &none  &none  &none
-&none  &none         &none         &none           &none         &none           &none  &none  &none  &none  &none  &none
-                                   &bt BT_CLR_ALL  &bt BT_NXT    &bt BT_CLR      &none  &none  &none
+&none  &kp PLUS      &kp N7        &kp N8        &kp N9        &kp MINUS        &kp RC(Y)             &kp RC(V)             &kp RC(C)             &kp RC(X)             &kp RC(Z)             &none
+&none  &kp ASTERISK  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp SLASH        &kp LS(LC(NUMBER_6))  &kp LS(LC(NUMBER_7))  &kp LS(LC(NUMBER_8))  &kp LS(LC(NUMBER_9))  &kp LS(LC(NUMBER_0))  &none
+&none  &kp CARET     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH    &kp LS(LC(NUMBER_1))  &kp LS(LC(NUMBER_2))  &kp LS(LC(NUMBER_3))  &kp LS(LC(NUMBER_4))  &kp LC(LS(NUMBER_5))  &none
+                                   &kp DOT       &kp N0        &kp BACKSPACE    &HMR RCTRL TAB        &kp SPACE             &kp DELETE
             >;
-
-            label = "bluetooth";
         };
 
         qwerty {
@@ -228,14 +227,15 @@
             label = "qwerty";
         };
 
-        Revit {
-            label = "Revit";
+        bluetooth {
             bindings = <
-&none  &kp LEFT_BRACKET  &kp N7        &kp N8        &kp N9        &kp RIGHT_BRACKET    &kp RC(Y)             &kp RC(V)             &kp RC(C)             &kp RC(X)             &kp RC(Z)             &none
-&none  &kp SEMICOLON     &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL            &kp LS(LC(NUMBER_6))  &kp LS(LC(NUMBER_7))  &kp LS(LC(NUMBER_8))  &kp LS(LC(NUMBER_9))  &kp LS(LC(NUMBER_0))  &none
-&none  &kp GRAVE         &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH        &kp LS(LC(NUMBER_1))  &kp LS(LC(NUMBER_2))  &kp LS(LC(NUMBER_3))  &kp LS(LC(NUMBER_4))  &kp LC(LS(NUMBER_5))  &none
-                                       &kp DOT       &kp N0        &kp BACKSPACE        &HMR RCTRL TAB        &kp SPACE             &kp DELETE
+&none  &none         &none         &none           &none         &none           &none  &none  &none  &none  &none  &none
+&none  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2    &bt BT_SEL 3  &bt BT_SEL 4    &none  &none  &none  &none  &none  &none
+&none  &none         &none         &none           &none         &none           &none  &none  &none  &none  &none  &none
+                                   &bt BT_CLR_ALL  &bt BT_NXT    &bt BT_CLR      &none  &none  &none
             >;
+
+            label = "bluetooth";
         };
     };
 };
