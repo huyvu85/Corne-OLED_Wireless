@@ -102,6 +102,18 @@
             key-positions = <11 23 35>;
             layers = <0>;
         };
+
+        RevitTo0 {
+            bindings = <&to 0>;
+            key-positions = <39 40 41>;
+            layers = <9>;
+        };
+
+        ToRevit {
+            bindings = <&to 9>;
+            key-positions = <39 40 41>;
+            layers = <0>;
+        };
     };
 
     keymap {
@@ -219,10 +231,10 @@
         Revit {
             label = "Revit";
             bindings = <
-&none  &kp LEFT_BRACKET  &kp N7        &kp N8        &kp N9        &kp RIGHT_BRACKET    &kp RC(Y)   &kp RC(V)        &kp RC(C)  &kp RC(X)      &kp RC(Z)      &none
-&none  &kp SEMICOLON     &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL            &none       &kp RIGHT_SHIFT  &kp RCTRL  &kp RIGHT_ALT  &kp RIGHT_WIN  &none
-&none  &kp GRAVE         &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH        &kp TAB     &kp SPACE        &kp SLASH  &kp COMMA      &kp PERIOD     &none
-                                       &kp DOT       &kp N0        &HMR RCTRL TAB       &kp ESCAPE  &none            &none
+&none  &kp LEFT_BRACKET  &kp N7        &kp N8        &kp N9        &kp RIGHT_BRACKET    &kp RC(Y)             &kp RC(V)             &kp RC(C)             &kp RC(X)             &kp RC(Z)             &none
+&none  &kp SEMICOLON     &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL            &kp LS(LC(NUMBER_6))  &kp LS(LC(NUMBER_7))  &kp LS(LC(NUMBER_8))  &kp LS(LC(NUMBER_9))  &kp LS(LC(NUMBER_0))  &none
+&none  &kp GRAVE         &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH        &kp LS(LC(NUMBER_1))  &kp LS(LC(NUMBER_2))  &kp LS(LC(NUMBER_3))  &kp LS(LC(NUMBER_4))  &kp LC(LS(NUMBER_5))  &none
+                                       &kp DOT       &kp N0        &kp BACKSPACE        &HMR RCTRL TAB        &kp SPACE             &kp DELETE
             >;
         };
     };
