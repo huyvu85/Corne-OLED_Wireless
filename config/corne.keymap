@@ -241,7 +241,7 @@
                                    &none         &none         &none             &none  &none           &none
             >;
 
-            label = "bluetooth";
+            label = "Bluetooth";
         };
     };
 };
