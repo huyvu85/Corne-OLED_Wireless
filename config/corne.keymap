@@ -95,7 +95,7 @@
             layers = <0>;
         };
 
-        to_default_layer {
+        toBasis {
             bindings = <&to 0>;
             key-positions = <38 37 36>;
             layers = <6 8 7>;
@@ -209,8 +209,8 @@
             bindings = <
 &none  &kp PLUS      &kp N7        &kp N8        &kp N9        &kp MINUS        &kp RC(Y)             &kp RC(V)             &kp RC(C)             &kp RC(X)             &kp RC(Z)             &none
 &none  &kp ASTERISK  &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp SLASH        &kp LS(LC(NUMBER_6))  &kp LS(LC(NUMBER_7))  &kp LS(LC(NUMBER_8))  &kp LS(LC(NUMBER_9))  &kp LS(LC(NUMBER_0))  &none
-&none  &kp CARET     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH    &kp LS(LC(NUMBER_1))  &kp LS(LC(NUMBER_2))  &kp LS(LC(NUMBER_3))  &kp LS(LC(NUMBER_4))  &kp LC(LS(NUMBER_5))  &none
-                                   &kp DOT       &kp N0        &kp BACKSPACE    &HMR RCTRL TAB        &kp SPACE             &kp DELETE
+&none  &kp CARET     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSPACE    &kp LS(LC(NUMBER_1))  &kp LS(LC(NUMBER_2))  &kp LS(LC(NUMBER_3))  &kp LS(LC(NUMBER_4))  &kp LC(LS(NUMBER_5))  &none
+                                   &kp DOT       &kp N0        &kp ENTER        &HMR RCTRL TAB        &kp ESCAPE            &kp DELETE
             >;
         };
 
