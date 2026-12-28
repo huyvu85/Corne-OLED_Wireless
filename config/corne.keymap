@@ -215,5 +215,15 @@
 
             label = "qwerty";
         };
+
+        Revit {
+            label = "Revit";
+            bindings = <
+&none  &kp LEFT_BRACKET  &kp N7        &kp N8        &kp N9        &kp RIGHT_BRACKET    &kp RC(Y)   &kp RC(V)        &kp RC(C)  &kp RC(X)      &kp RC(Z)      &none
+&none  &kp SEMICOLON     &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp EQUAL            &none       &kp RIGHT_SHIFT  &kp RCTRL  &kp RIGHT_ALT  &kp RIGHT_WIN  &none
+&none  &kp GRAVE         &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp BACKSLASH        &kp TAB     &kp SPACE        &kp SLASH  &kp COMMA      &kp PERIOD     &none
+                                       &kp DOT       &kp N0        &HMR RCTRL TAB       &kp ESCAPE  &none            &none
+            >;
+        };
     };
 };
