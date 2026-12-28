@@ -112,6 +112,12 @@
             key-positions = <39 40 41>;
             layers = <0>;
         };
+
+        space_Revit {
+            bindings = <&kp SPACE>;
+            key-positions = <40 41>;
+            layers = <7>;
+        };
     };
 
     keymap {
