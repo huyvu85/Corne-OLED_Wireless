@@ -120,6 +120,18 @@
             key-positions = <40 41>;
             layers = <7>;
         };
+
+        max_win {
+            bindings = <&kp LG(UP_ARROW)>;
+            key-positions = <40 37>;
+            layers = <0>;
+        };
+
+        restore_win {
+            bindings = <&kp LG(DOWN_ARROW)>;
+            key-positions = <36 41>;
+            layers = <0>;
+        };
     };
 
     keymap {
